@@ -1,0 +1,130 @@
+body {
+  border: solid black;
+    margin: 220px 0 0 0; /* Espacio superior para el header fijo */
+    font-family: sans-serif;
+    background-color: #666c13; /* Un color de fondo general gris claro */
+}
+
+/* Estilo para el contenedor que centra el contenido */
+.container {
+  align-content: center;
+  border: solid red;
+    max-width: 400px;
+    height: 120px;
+    margin: 0 50px;
+    padding: 0 20px; /* Espacio a los lados en pantallas pequeñas */
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000; /* pone la barra de nav por encima de todo(las cards) */
+  background-color: rgba(10, 10, 10, 0.8); /* semi-transparente */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.nav-container .logo-img {
+  height: 70px;
+    font-size: 1.5rem;
+    transform: rotate(6deg) translateY(-7px);
+  margin-right: -1.5rem; /* Superpone levemente el texto para que no haya separación visible */
+  }
+.logo{
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.logo-wrapper {
+  display: flex;        /* Usa flexbox para alinear imagen y texto */
+  align-items: center;  /* Centra verticalmente ambos elementos */
+  gap: 10px;            /* Añade espacio entre la imagen y el texto */
+}
+
+.nav-links {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+        transition: all 0.3s ease;
+}
+.nav-links a{
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.2s ease;
+}
+.nav-links a:hover {
+        opacity: 0.7;
+        transform: translateY(-2px);
+}
+.menu-btn{
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
+        display: none;
+}
+
+@media (max-width: 768px) {
+        .menu-btn {
+                display: block;
+        }
+        .nav-links {
+                position: fixed;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background-color: black;
+                flex-direction: column;
+                align-items: center;
+                padding: 1rem 0;
+                clip-path: circle(0px at 90% -10%);
+                pointer-events: none;
+        }
+        .nav-links.active {
+                clip-path: circle(1000px at 90% -10%);
+                pointer-events: all;
+        }
+        .nav-links li {
+                opacity: 0;
+                transform: translateY(20px);
+                transition: all 0.3s ease;
+        
+        }
+        .nav-links.active li {
+                opacity: 1;
+                transform: translateY(0);
+        }
+        .nav-links li:nth-child(1) {transition-delay: 0.1s;}
+        .nav-links li:nth-child(2) {transition-delay: 0.2s;}
+        .nav-links li:nth-child(3) {transition-delay: 0.3s;}
+        .nav-links li:nth-child(4) {transition-delay: 0.4s;}
+
+
+
+
+        .menu-btn {
+                display: block;
+        }
+}
+
+/* Estilo para el contenedor principal blanco */
+.container-blanco {
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+    position: relative; /* Asegura que la superposición funcione correctamente */
+}
