@@ -1,18 +1,16 @@
 body {
-  border: solid black;
-    margin: 220px 0 0 0; /* Espacio superior para el header fijo */
+    margin: 0;
+    padding-top: 80px; /* Espacio superior para el header fijo */
     font-family: sans-serif;
-    background-color: #666c13; /* Un color de fondo general gris claro */
 }
 
 /* Estilo para el contenedor que centra el contenido */
 .container {
   align-content: center;
-  border: solid red;
-    max-width: 400px;
-    height: 120px;
-    margin: 0 50px;
-    padding: 0 20px; /* Espacio a los lados en pantallas pequeñas */
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    padding: 30px 20px; /* Espacio a los lados en pantallas pequeñas */
 }
 
 nav{
@@ -127,4 +125,17 @@ nav{
     border-radius: 8px; /* Bordes redondeados */
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
     position: relative; /* Asegura que la superposición funcione correctamente */
+}
+
+/* Estilos para el modal */
+.modal {
+    z-index: 3000 !important; /* Por encima del header (z-index 2000) */
+}
+
+.modal-dialog {
+    margin-top: 110px; /* Header ~80px + 20px extra = 100px, más 10px para más separación */
+}
+
+.modal-backdrop {
+    z-index: 2999 !important; /* Justo debajo del modal pero arriba del header */
 }

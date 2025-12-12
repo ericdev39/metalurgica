@@ -1,13 +1,14 @@
 <?php
 
-$host = "";
+$host = "localhost";
 $usuario = "root";
 $pasword = "";
 $baseDeDatos = "metalbrix";
 
-$conexion = new mysqli($host, $usuario, $pasword, $baseDeDatos);
-
-if ($conexion->connect_error) {
-    die("error de conexion: " . $conexion->connect_error);
+try {
+    $pdo = new PDO("mysql:host=$host;dbname=$baseDeDatos;charset=utf8", $usuario, $pasword);
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch(PDOException $e) {
+    die("Error de conexión: " . $e->getMessage());
 }
 ?>

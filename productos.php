@@ -11,7 +11,6 @@
     body {
   padding-top: 130px; /* Altura del header */
 }
-
 .btn{
     margin-bottom: 40px;
     padding: 10px 20px;
@@ -31,23 +30,105 @@
     color: white;
 }
 
+.redondeado {
+    border-radius: 0.25rem;
+}
+
+.flotante-inicio {
+    float: none;
+}
+
+.flotante-fin {
+    float: none;
+}
+
+.centro-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bloque {
+    display: block;
+}
+
+/* Contenedor de cuadrícula para las imágenes */
+.contenedor-imagenes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .contenedor-imagenes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor-imagenes {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Estilos para las imágenes dentro de la cuadrícula */
+.imagen-producto {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Animación de aparición para las imágenes */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Clase para las imágenes con animación */
+.imagen-producto {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    animation: fadeInScale 0.6s ease-out;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-radius: 0.25rem;
+}
+
+.imagen-producto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
 </style>
 <div class="d-flex justify-content-center gap-4 cards-row">
-<a class="btn btn-warning" href="trabajo.php">COTIZADOR DE TRABAJOS</a>
+<form action="" method="post" enctype="multipart/form-data">
+<button type="button" class="btn btn-primary"><a href="trabajo.php?abrir_modal=1" style="text-decoration: none; color: inherit;">COTIZADOR DE TRABAJOS</a></button>
 </div>
 
-<img src="img/cañosmetalicos.png" class="rounded float-start" alt="...">
-<img src="img/perfilesmetalicos.jpg" class="rounded mx-auto d-block" alt="...">
-<img src="img/varilla-d-hierro.jpg" class="rounded float-end" alt="...">
-<img src="img/cañosmetalicos.png" class="rounded float-start" alt="...">
-<img src="img/perfilesmetalicos.jpg" class="rounded mx-auto d-block" alt="...">
-<img src="img/varilla-d-hierro.jpg" class="rounded float-end" alt="...">
-<img src="img/cañosmetalicos.png" class="rounded float-start" alt="...">
-<img src="img/perfilesmetalicos.jpg" class="rounded mx-auto d-block" alt="...">
-<img src="img/varilla-d-hierro.jpg" class="rounded float-end" alt="...">
-<img src="img/cañosmetalicos.png" class="rounded float-start" alt="...">
-<img src="img/perfilesmetalicos.jpg" class="rounded mx-auto d-block" alt="...">
-<img src="img/varilla-d-hierro.jpg" class="rounded float-end" alt="...">
+
+<div class="contenedor-imagenes">
+<img src="img/cañosmetalicos.png" class="redondeado imagen-producto" alt="Cañosmetalicos">
+<img src="img/perfilesmetalicos.jpg" class="redondeado imagen-producto" alt="Perfilesmetalicos">
+<img src="img/varilla-d-hierro.jpg" class="redondeado imagen-producto" alt="Varilla de hierro">
+<img src="img/cañosmetalicos.png" class="redondeado imagen-producto" alt="Cañosmetalicos">
+<img src="img/perfilesmetalicos.jpg" class="redondeado imagen-producto" alt="Perfilesmetalicos">
+<img src="img/varilla-d-hierro.jpg" class="redondeado imagen-producto" alt="Varilla de hierro">
+<img src="img/cañosmetalicos.png" class="redondeado imagen-producto" alt="Cañosmetalicos">
+<img src="img/perfilesmetalicos.jpg" class="redondeado imagen-producto" alt="Perfilesmetalicos">
+<img src="img/varilla-d-hierro.jpg" class="redondeado imagen-producto" alt="Varilla de hierro">
+<img src="img/cañosmetalicos.png" class="redondeado imagen-producto" alt="Cañosmetalicos">
+<img src="img/perfilesmetalicos.jpg" class="redondeado imagen-producto" alt="Perfilesmetalicos">
+<img src="img/varilla-d-hierro.jpg" class="redondeado imagen-producto" alt="Varilla de hierro">
+</div>
 
 <header>
   <nav>
